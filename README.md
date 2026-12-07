@@ -67,5 +67,5 @@ Cut salary-report processing effort by **95%** with a Python NLP pipeline (PDF â
 
 ---
 
-<p align="center"><i>Off the keyboard: sleight-of-hand card magic, poker theory, and varsity badminton (captain, 5th at CWOSSA 2025).</i><br>
+<p align="center"><i>Off the keyboard I do sleight-of-hand card magic. The hours nobody sees are what make the result look effortless, in magic and in code.</i><br>
 <a href="https://yashpatel2008.github.io"><b>Pick a card on my site â†’</b></a></p>
